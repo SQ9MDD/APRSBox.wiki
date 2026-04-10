@@ -27,8 +27,6 @@ Sekcja ta definiuje, jak Twoja stacja będzie widoczna w sieci APRS.
 * **Ścieżka beaconu** – ścieżka pakietu w sieci (np. `WIDE2-2`).
 * **Tablica symboli / Kod symbolu** – pozwala wybrać ikonę, która będzie wyświetlana na mapach APRS (np. dom, samochód, cyfra).
 
-<br>
-
 > [!IMPORTANT]
 > Dla stacji nieruchomych interwał powinien być minimum 30 minut!
 
