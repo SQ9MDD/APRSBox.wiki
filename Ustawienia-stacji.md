@@ -8,6 +8,9 @@ W tej sekcji konfigurujemy parametry identyfikacyjne stacji, jej położenie geo
 * [Status APRS](#status-aprs)
 * [Log TX stacji](#log-tx-stacji)
 
+<a href="https://github.com/user-attachments/assets/e90a10de-d27a-49ee-b74d-1392e47365d1" target="_blank">
+  <img src="https://github.com/user-attachments/assets/e90a10de-d27a-49ee-b74d-1392e47365d1" width="800" alt="Kliknij, aby powiększyć">
+</a>
 ---
 
 <a name="beacon-pozycji"></a>
