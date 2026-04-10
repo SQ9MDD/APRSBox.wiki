@@ -1,4 +1,4 @@
 # APRSBox User Guide
 
-[POLISH](polish)
-[ENGLISH](english)
+* [POLISH](polish)
+* [ENGLISH](english)
