@@ -35,7 +35,7 @@ W tym polu konfigurujemy interfejs TNC, wpisując następujące parametry:
 * **Nazwa** – unikalna nazwa własna interfejsu.
 * **Pasmo** – pasmo, na którym pracuje radiotelefon (np. 2m, 70cm lub 6m).
 * **Typ** – wybór rodzaju transmisji: port szeregowy (fizyczny/Bluetooth) lub sieciowy (TCP/IP).
-* **Ścieżka/Adres** – ścieżka do urządzenia w systemie (np. `/dev/ttyUSB0`) lub adres IP urządzenia sieciowego.
+* **Ścieżka/Adres** – ścieżka do urządzenia w systemie (np. `/dev/ttyUSB0` lub `/dev/ttyACM0`) lub adres IP urządzenia sieciowego i port (`ADRES_IP:PORT`).
 * **Prędkość** – prędkość połączenia szeregowego (Baudrate).
 
 **Opcje dodatkowe:**
