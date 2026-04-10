@@ -31,7 +31,19 @@ Poniższa instrukcja zakłada, że system Alpine, Debian, Ubuntu albo Raspberry 
 
 4. Pobierz i uruchom instalator APRSBox.
 
-   `curl -fsSL https://raw.githubusercontent.com/SQ9MDD/APRSBox/main/scripts/install.sh | bash`
+**Alpine Linux** (pracuj jako użytkownik root):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/SQ9MDD/APRSBox/main/scripts/install.sh | \
+  env APRSBOX_GIT_URL=https://github.com/SQ9MDD/APRSBox.git APRSBOX_GIT_BRANCH=main sh
+```
+
+**Raspberry Pi OS / Debian / Debian** (polecenie używa `sudo` użytkownik musi mieć możliwość użycia `sudo`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/SQ9MDD/APRSBox/main/scripts/install.sh | \
+  sudo env APRSBOX_GIT_URL=https://github.com/SQ9MDD/APRSBox.git APRSBOX_GIT_BRANCH=main sh
+```
 
 5. Poczekaj na zakończenie instalacji.
 
