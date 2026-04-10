@@ -52,7 +52,7 @@ curl -fsSL https://raw.githubusercontent.com/SQ9MDD/APRSBox/main/scripts/install
    Przykład:
    `http://192.168.1.100:8000`
 
-* domyślny login: **admin **
+* domyślny login: **admin**
 * domyślne hasło: **aprs**
 
 7. Zaloguj się do panelu WWW i wykonaj podstawową konfigurację:
