@@ -29,7 +29,7 @@ Sekcja ta definiuje, jak Twoja stacja będzie widoczna w sieci APRS.
 
 <br>
 
-> [!TIP]
+> [!IMPORTANT]
 > Dla stacji nieruchomych interwał powinien być minimum 30 minut!
 
 <a name="lokalizacja-i-mapa"></a>
@@ -55,7 +55,8 @@ Status to osobna ramka tekstowa wysyłana niezależnie od pozycji, informująca 
 * **Treść statusu** – dowolny komunikat tekstowy (maksymalnie 62 znaki).
 * **Status APRS co** – częstotliwość wysyłania ramki statusu.
 * **Włącz okresowe nadawanie statusu** – checkbox aktywujący tę funkcję.
-
+> [!IMPORTANT]
+> Status powinien być wysyłany co minimum 30 minut!
 <br>
 
 <img width="1000" alt="Status APRS" src="https://github.com/user-attachments/assets/0019b8b3-a748-4560-914c-6cce7a2beedf" />
