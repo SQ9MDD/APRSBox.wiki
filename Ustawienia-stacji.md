@@ -10,12 +10,12 @@ W tej sekcji konfigurujemy parametry identyfikacyjne stacji, jej położenie geo
 
 <br>
 
-<img width="1665" height="875" alt="Moje ustawienia" src="https://github.com/user-attachments/assets/457d6b27-4344-45a4-900c-ebd0b5ad8a01" />
+<img width="1000" alt="Moje ustawienia" src="https://github.com/user-attachments/assets/457d6b27-4344-45a4-900c-ebd0b5ad8a01" />
+
 ---
 
 <a name="beacon-pozycji"></a>
 ## Beacon pozycji
-
 
 Sekcja ta definiuje, jak Twoja stacja będzie widoczna w sieci APRS.
 
@@ -30,7 +30,7 @@ Sekcja ta definiuje, jak Twoja stacja będzie widoczna w sieci APRS.
 <br>
 
 > [!TIP]
->Dla stacji nieruchomych interwał powinien być minimum 30 minut!
+> Dla stacji nieruchomych interwał powinien być minimum 30 minut!
 
 <a name="lokalizacja-i-mapa"></a>
 ## Lokalizacja i Mapa
@@ -45,8 +45,7 @@ Współrzędne można wpisać ręcznie w pola **Szerokość** i **Długość geo
 
 <br>
 
-<img width="1652" height="589" alt="Beacon pozycji" src="https://github.com/user-attachments/assets/6cd4f972-b10e-4455-8e64-443d0aa2edef" />
-
+<img width="1000" alt="Beacon pozycji" src="https://github.com/user-attachments/assets/6cd4f972-b10e-4455-8e64-443d0aa2edef" />
 
 <a name="status-aprs"></a>
 ## Status APRS
@@ -59,7 +58,7 @@ Status to osobna ramka tekstowa wysyłana niezależnie od pozycji, informująca 
 
 <br>
 
-<img width="1627" height="205" alt="Status APRS" src="https://github.com/user-attachments/assets/0019b8b3-a748-4560-914c-6cce7a2beedf" />
+<img width="1000" alt="Status APRS" src="https://github.com/user-attachments/assets/0019b8b3-a748-4560-914c-6cce7a2beedf" />
 
 <a name="log-tx-stacji"></a>
 ## Log TX stacji
@@ -68,7 +67,6 @@ Na dole strony znajduje się tabela zawierająca historię ostatnio wysłanych r
 
 * **Status** – informacja, czy ramka została poprawnie wysłana (np. zielone pole "WYŁANE").
 * **Ramka** – podgląd surowego tekstu ramki AX.25, która trafiła do eteru.
-
 
 > [!IMPORTANT]
 > Po zmianie jakichkolwiek parametrów należy kliknąć przycisk **Zapisz ustawienia stacji**. Możesz również użyć przycisku **Wyślij beacon**, aby wymusić natychmiastowe nadanie ramki pozycji w celu przetestowania konfiguracji.
