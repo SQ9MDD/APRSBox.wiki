@@ -22,11 +22,10 @@ To wiki jest skierowane przede wszystkim do operatorów i użytkowników końcow
 Jeżeli dopiero zaczynasz pracę z APRSBox, zacznij od tych stron:
 
 1. [Instalacja](Instalacja)
-2. [Szybki start](Szybki-start)
-3. [Przegląd konfiguracji](Przeglad-konfiguracji)
-4. [Ustawienia stacji](Ustawienia-stacji)
-5. [Interfejsy TNC](Interfejsy-TNC)
-6. [Digipeater i iGate](Digipeater-i-iGate)
+2. [Interfejsy TNC](Interfejsy-TNC)
+3. [Ustawienia stacji](Ustawienia-stacji)
+4. [Ustawienia WX](Ustawienia-wx)
+
 
 ## Ważna uwaga
 
