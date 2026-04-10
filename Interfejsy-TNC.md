@@ -20,6 +20,8 @@ Poniżej zrzut ekranu z zakładki TNC z panelu głównego APRSBox, który skład
 * **Skonfigurowane TNC**: pole z zapisanymi interfejsami TNC.
 * **Dodaj TNC**: w tym polu wprowadza się interfejsy do konfiguracji.
 
+<br>
+
 <img src="https://github.com/user-attachments/assets/43fe158c-a1dd-42fc-a2a9-de0e316d999a" width="800" alt="Zakładka TNC">
 
 <a name="skonfigurowane-tnc"></a>
@@ -43,6 +45,8 @@ W tym polu konfigurujemy interfejs TNC, wpisując następujące parametry:
 * **Blokuj TX na tym interfejsie** – wyłącza możliwość nadawania przez to TNC (tryb tylko do odbioru).
 * **Udostępnij port** – włącza funkcję serwera TCP dla tego interfejsu.
 
+<br>
+
 <img width="466" height="389" alt="Dodaj TNC" src="https://github.com/user-attachments/assets/6b7021b3-6126-4198-9d4f-e850ec9fa0b5" />
 
 <a name="udostepnianie-portu"></a>
@@ -54,6 +58,8 @@ Sekcja ta pozwala na udostępnienie strumienia danych z TNC dla zewnętrznych kl
 * **Port** – numer portu TCP (maksymalnie 3 jednoczesnych klientów).
 * **Biała lista** – lista adresów IP z uprawnieniami do połączenia (oddzielone nową linią lub przecinkiem).
 * **Notatki** – własne uwagi do danej konfiguracji.
+
+<br>
 
 <img width="470" height="520" alt="Udostepnianie portu" src="https://github.com/user-attachments/assets/b6055cb9-0e7b-42ac-8124-66864c196348" />
 
