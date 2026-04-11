@@ -39,7 +39,7 @@ APRSBox jest projektem rozwijanym aktywnie. Niektóre funkcje mogą się zmienia
 
 APRSBox jest przeznaczony między innymi dla:
 
-- domowych stacji APRS
+- domowych i klubowych stacji APRS
 - węzłów digipeater
 - instalacji typu iGate
 - eksperymentalnych konfiguracji APRS
