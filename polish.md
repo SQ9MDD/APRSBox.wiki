@@ -25,6 +25,10 @@ Jeżeli dopiero zaczynasz pracę z APRSBox, zacznij od tych stron:
 2. [Interfejsy TNC](Interfejsy-TNC)
 3. [Ustawienia stacji](Ustawienia-stacji)
 4. [Ustawienia WX](Ustawienia-wx)
+5. [Wiadomości](wiadomosci)
+6. [Obiekty i Itemy](obiekty-itemy)
+7. [Biuletyny](biuletyny)
+8. [Reguły Digi](reguly_digi)
 
 
 ## Ważna uwaga
